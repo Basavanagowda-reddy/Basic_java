@@ -1,0 +1,6 @@
+package threads;
+//process Synchronization
+//Process Synchronization is a technique used to coordinate the execution of multiple processes. It ensures that the shared resources are safe and in order.
+public class Bank {
+
+}

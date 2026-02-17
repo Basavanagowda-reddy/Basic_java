@@ -1,0 +1,61 @@
+package opps;
+
+class Person{
+	
+	public static void behaviour() {
+		System.out.println("hi this is person");
+	}
+	public static  String identifications1(int age,String name,double d) {
+		return "the name of person is: "+name+" snd is age is: "+age+"and height :"+d;
+		
+	}
+	public  String identifications1(Double height,String name,int age) {
+		return "the name of person is: "+name+" snd is age is: "+age+"and height :"+height;
+		
+	}
+	public  String identifications1(String name,int height) {
+		return "the name of person is: "+name+"and height :"+height;
+		
+	}
+	public char[] identifications(String string, String string2, int i) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+}
+
+class Father extends Person{
+	
+	
+	public static void behaviour() {
+		System.out.println("hi this is Father");
+	}
+	
+	public  String identificati(String name,String color,int age) {
+		return "the name of person is: "+name  +"   snd is age is: "+color+" and color is :"+age;
+		
+	}
+	
+}
+
+public class Polymerphism {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Person p1=new Person();
+		Person.behaviour();
+		System.out.println(Person.identifications1(23,"reddy",5.4));
+		
+		System.out.println(p1.identifications1("reddy", 6));
+		System.out.println(p1.identifications1(5.6,"reddy", 25));
+		
+		
+		Father p2=new Father();
+		Father.behaviour();
+		
+		
+		System.out.println(p2.identificati("black","reddy", 25));
+		
+
+	}
+
+}

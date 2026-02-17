@@ -1,0 +1,30 @@
+package threads;
+//process Synchronization
+//Process Synchronization is a technique used to coordinate the execution of multiple processes. It ensures that the shared resources are safe and in order.
+class BankAccount{
+	private int bal=10000;
+	
+	public synchronized void Deposit(int amount) {
+		bal=bal+amount;
+      
+        System.out.println("Deposited: " + amount
+                           + ", Balance: " + bal);
+    }
+	
+	public synchronized void withDraw(int amount) {
+		if(bal>=amount) {
+			bal=bal-amount;
+	          System.out.println("Deposited: " + amount
+	                           + ", Balance: " + bal);
+	    }
+		}
+	}
+		         
+	
+
+
+
+
+public class Bank {
+
+}

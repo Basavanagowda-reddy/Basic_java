@@ -1,0 +1,14 @@
+package streamss;
+
+import java.util.Arrays;
+import java.util.List;
+
+public class StreamCreation {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		List<String> lst=Arrays.asList("java","react","c++");
+
+	}
+
+}

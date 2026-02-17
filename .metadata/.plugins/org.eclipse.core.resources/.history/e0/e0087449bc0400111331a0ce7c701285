@@ -1,0 +1,39 @@
+package collections;
+
+import java.util.*;
+
+public class ArrysList {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	List<String> li=new ArrayList();
+	//add
+	li.add("java");
+	li.add("python");
+	li.add("c++");
+	li.add("c");
+	li.add("DSA");
+	
+    System.out.println("Elements of List are:");
+    System.out.println(li);
+//
+    for(String s:li) {
+    	System.out.println(s);
+    	
+    	//set
+   
+   	
+    // use indexOf() to find the first occurrence of an element in the list
+     
+   	
+    }
+	li.set(2, "c+++");
+	
+   	System.out.println(li);
+    int i=li.indexOf(2);
+    System.out.println(i);
+	
+	}
+
+}

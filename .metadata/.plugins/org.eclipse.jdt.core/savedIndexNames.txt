@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\DELL\Desktop\telusko_java\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+3930456994.index
+3189167575.index

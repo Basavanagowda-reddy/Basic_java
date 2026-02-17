@@ -1,0 +1,18 @@
+package threads;
+
+
+class MyThread extends Thread {
+	public void run() {
+		String str="Thread started running";
+		System.out.println(str);
+	}
+}
+public class Threads {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+        MyThread my=new MyThread();
+        my.start();
+	}
+
+}
