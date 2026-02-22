@@ -1,6 +1,6 @@
 package opps;
 
-
+//this is abstraction
 abstract class Shape{
 	String color;
 	abstract double area();
